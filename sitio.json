@@ -57,7 +57,8 @@
     "Análisis Estructural": "Structural Analysis",
     "Simulación de Sistemas Industriales": "Industrial Systems Simulation",
     "Investigación de Operaciones": "Operations Research",
-    "Análisis Estructural II": "Structural Analysis II"
+    "Análisis Estructural II": "Structural Analysis II",
+    "Análisis Estructural I": "Structural Analysis I"
   },
   "orden_cursos": [
     "Estática",
@@ -91,7 +92,8 @@
     "Análisis Estructural",
     "Simulación de Sistemas Industriales",
     "Investigación de Operaciones",
-    "Análisis Estructural II"
+    "Análisis Estructural II",
+    "Análisis Estructural I"
   ],
   "marca_agua": {
     "texto": "LINDEY",
