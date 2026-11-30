@@ -19,7 +19,9 @@
     "PUCP": "Pontificia Universidad Católica del Perú",
     "UPC": "Universidad Peruana de Ciencias Aplicadas",
     "USIL": "Universidad San Ignacio de Loyola",
-    "ULIMA": "Universidad de Lima"
+    "ULIMA": "Universidad de Lima",
+    "UCV": "Universidad César Vallejo",
+    "UDLA": "Universidad de Las Américas"
   },
   "nombre_en": "Lindey Library",
   "descripcion_en": "Free library of university engineering exercises with full problem statement and figure: Statics, Dynamics, Strength of Materials, Mechanics of Materials and more.",
@@ -53,7 +55,9 @@
     "Analítica de Datos": "Data Analytics",
     "Mecánica Clásica": "Classical Mechanics",
     "Análisis Estructural": "Structural Analysis",
-    "Simulación de Sistemas Industriales": "Industrial Systems Simulation"
+    "Simulación de Sistemas Industriales": "Industrial Systems Simulation",
+    "Investigación de Operaciones": "Operations Research",
+    "Análisis Estructural II": "Structural Analysis II"
   },
   "orden_cursos": [
     "Estática",
@@ -85,7 +89,9 @@
     "Analítica de Datos",
     "Mecánica Clásica",
     "Análisis Estructural",
-    "Simulación de Sistemas Industriales"
+    "Simulación de Sistemas Industriales",
+    "Investigación de Operaciones",
+    "Análisis Estructural II"
   ],
   "marca_agua": {
     "texto": "LINDEY",
