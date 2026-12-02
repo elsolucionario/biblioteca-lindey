@@ -41,6 +41,8 @@ import zlib
 from datetime import date
 from pathlib import Path
 from urllib.parse import quote, urlparse
+import hashlib as _hl
+VERSION_CSS = _hl.md5(open(__import__("os").path.join(__import__("os").path.dirname(__import__("os").path.abspath(__file__)), "estaticos", "estilos.css"), "rb").read()).hexdigest()[:8]
 
 try:
     from PIL import Image
@@ -753,20 +755,25 @@ def aviso_chile(sitio, sigla, idioma="es"):
     if not sigla or sigla not in (sitio.get("universidades_chile") or []):
         return ""
     if idioma == "en":
-        titulo = "Studying in Chile? We help students from every Chilean university and institute"
-        texto = ("IACC, UNAB, UDLA, UCSC and more. We have a <strong>Chilean bank account</strong>: "
-                 "pay by local transfer in Chilean pesos (CLP), quick and hassle-free.")
-        boton = "Message us on WhatsApp"
-        msg = "Hi Lindey, I'm a student in Chile and I'd like my solution."
+        eti, tit = "Service in Chile", "We help students from <em>every university and institute in Chile</em>"
+        puntos = [("Chilean bank account", "pay by local transfer in CLP"),
+                  ("IACC, UNAB, UDLA, UCSC", "and many more"),
+                  ("Fast reply", "directly on WhatsApp")]
+        boton, msg = "Request on WhatsApp", "Hi Lindey, I'm a student in Chile and I'd like my solution."
     else:
-        titulo = "¿Estudias en Chile? Ayudamos a estudiantes de todas las universidades e institutos de Chile"
-        texto = ("IACC, UNAB, UDLA, UCSC y más. Contamos con <strong>cuenta bancaria chilena</strong>: "
-                 "paga por transferencia local en pesos chilenos (CLP), rápido y sin complicaciones.")
-        boton = "Escríbenos por WhatsApp"
-        msg = "Hola Lindey, soy estudiante de Chile y quiero pedir mi solucionario."
-    return (f'<aside class="aviso-pais" aria-label="Chile">{bandera("Chile")}'
-            f'<div class="aviso-pais__texto"><p class="aviso-pais__titulo">{titulo}</p><p>{texto}</p></div>'
-            f'<a class="boton aviso-pais__boton" href="{esc(enlace_whatsapp(sitio, msg))}" rel="noopener">{boton}</a></aside>')
+        eti, tit = "Atención en Chile", "Ayudamos a estudiantes de <em>todas las universidades e institutos de Chile</em>"
+        puntos = [("Cuenta bancaria chilena", "paga por transferencia local en CLP"),
+                  ("IACC, UNAB, UDLA, UCSC", "y muchas más"),
+                  ("Respuesta rápida", "directo por WhatsApp")]
+        boton, msg = "Pedir por WhatsApp", "Hola Lindey, soy estudiante de Chile y quiero pedir mi solucionario."
+    check = ('<svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#84ff3f"/>'
+             '<path d="M5.5 10.4l3 3 6-6.4" fill="none" stroke="#060f27" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>')
+    lis = "".join(f'<li>{check}<span><strong>{a}</strong> {b}</span></li>' for a, b in puntos)
+    return (f'<aside class="aviso-pais" aria-label="Chile">'
+            f'<div class="aviso-pais__cuerpo"><p class="aviso-pais__eti">{bandera("Chile")}<span>{eti}</span></p>'
+            f'<p class="aviso-pais__titulo">{tit}</p><ul class="aviso-pais__lista">{lis}</ul></div>'
+            f'<a class="aviso-pais__boton" href="{esc(enlace_whatsapp(sitio, msg))}" rel="noopener">{boton}'
+            f'<span aria-hidden="true">→</span></a></aside>')
 
 
 def franja_paises(sitio):
@@ -892,7 +899,7 @@ def pagina(sitio, *, raiz, ruta, titulo, descripcion, contenido, imagen_social=N
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#060f27">{verificacion}
 <link rel="icon" href="{raiz}favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="{raiz}estilos.css">{bloques_ld}
+<link rel="stylesheet" href="{raiz}estilos.css?v={VERSION_CSS}">{bloques_ld}
 </head>
 <body class="{cuerpo_clase}" data-raiz="{raiz}" data-vistas-api="{esc(sitio['contador_vistas']['servicio'].rstrip('/'))}" data-vistas-espacio="{esc(sitio['contador_vistas']['espacio'])}">
 <a class="saltar" href="#contenido">{t['saltar']}</a>

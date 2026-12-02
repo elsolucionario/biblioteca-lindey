@@ -558,17 +558,36 @@ a.chip--curso:hover { color: #fff; }
 }
 
 /* Franja para estudiantes de Chile */
-.aviso-pais { display: flex; align-items: center; gap: 1rem; margin: 0 0 1.4rem; padding: 1rem 1.2rem;
-  border-radius: var(--radio); background: linear-gradient(110deg, var(--marino) 0%, var(--marino-medio) 70%, #1b2f78 100%);
-  color: #fff; box-shadow: var(--sombra); border-left: 6px solid #d52b1e; }
-.aviso-pais .pais__bandera svg { width: 42px; height: 28px; border-radius: 4px; box-shadow: 0 0 0 1px rgba(255,255,255,.35); }
-.aviso-pais__texto { flex: 1; min-width: 0; }
-.aviso-pais__texto p { margin: 0; color: #dbe8f7; font-size: .95rem; line-height: 1.45; }
-.aviso-pais__texto strong { color: var(--lima); }
-.aviso-pais .aviso-pais__titulo { color: #fff; font-weight: 800; font-size: 1.05rem; margin-bottom: .25rem; }
-.aviso-pais__boton { flex: none; background: var(--lima); color: var(--marino-profundo); font-weight: 800; white-space: nowrap; }
-.aviso-pais__boton:hover { background: #a4ff73; }
-@media (max-width: 720px) { .aviso-pais { flex-wrap: wrap; } .aviso-pais__boton { width: 100%; text-align: center; } }
-.aviso-pais .pais__bandera { flex: none; width: 46px; height: 31px; display: inline-flex; }
-.aviso-pais .pais__bandera svg { width: 46px; height: 31px; }
-@media (max-width: 720px) { .aviso-pais { align-items: flex-start; } .aviso-pais__boton { justify-content: center; } }
+.aviso-pais { position: relative; overflow: hidden; display: flex; align-items: center; gap: 1.5rem;
+  margin: 0 0 1.6rem; padding: 1.5rem 1.6rem 1.35rem; border-radius: 18px; color: #fff;
+  background: radial-gradient(120% 140% at 100% 0%, #1f3a8f 0%, rgba(31,58,143,0) 55%),
+              linear-gradient(120deg, #060f27 0%, #0b1d4a 60%, #10235d 100%);
+  box-shadow: 0 18px 40px -18px rgba(6,15,39,.55), inset 0 0 0 1px rgba(255,255,255,.06); }
+.aviso-pais::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 5px;
+  background: linear-gradient(90deg, #fff 0 50%, #d52b1e 50% 100%); }
+.aviso-pais::after { content: ""; position: absolute; right: -60px; bottom: -80px; width: 220px; height: 220px;
+  border-radius: 50%; background: radial-gradient(circle, rgba(132,255,63,.16), rgba(132,255,63,0) 70%); pointer-events: none; }
+.aviso-pais__cuerpo { flex: 1; min-width: 0; position: relative; z-index: 1; }
+.aviso-pais__eti { display: inline-flex; align-items: center; gap: .55rem; margin: 0 0 .7rem; padding: .3rem .75rem .3rem .35rem;
+  border-radius: 999px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.14);
+  font-size: .74rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: #dbe8f7; }
+.aviso-pais .pais__bandera { flex: none; display: inline-flex; width: 30px; height: 20px; }
+.aviso-pais .pais__bandera svg { width: 30px; height: 20px; border-radius: 4px; box-shadow: 0 0 0 1px rgba(255,255,255,.4); }
+.aviso-pais__titulo { margin: 0 0 .85rem; font-size: clamp(1.15rem, 2.2vw, 1.45rem); font-weight: 800; line-height: 1.25; color: #fff; letter-spacing: -.01em; }
+.aviso-pais__titulo em { font-style: normal; color: var(--lima); }
+.aviso-pais__lista { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem 1.4rem; }
+.aviso-pais__lista li { display: flex; align-items: center; gap: .5rem; font-size: .93rem; color: #c9d8ee; }
+.aviso-pais__lista svg { flex: none; }
+.aviso-pais__lista strong { color: #fff; font-weight: 700; }
+.aviso-pais__boton { position: relative; z-index: 1; flex: none; display: inline-flex; align-items: center; gap: .6rem;
+  padding: .95rem 1.4rem; border-radius: 12px; background: var(--lima); color: var(--marino-profundo);
+  font-weight: 800; font-size: 1rem; text-decoration: none; white-space: nowrap;
+  box-shadow: 0 10px 24px -10px rgba(132,255,63,.8); transition: transform .15s ease, box-shadow .15s ease; }
+.aviso-pais__boton span { font-size: 1.15rem; transition: transform .15s ease; }
+.aviso-pais__boton:hover { transform: translateY(-2px); box-shadow: 0 14px 28px -10px rgba(132,255,63,.95); }
+.aviso-pais__boton:hover span { transform: translateX(3px); }
+@media (max-width: 760px) {
+  .aviso-pais { flex-direction: column; align-items: stretch; gap: 1.1rem; padding: 1.35rem 1.15rem 1.15rem; }
+  .aviso-pais__lista { flex-direction: column; gap: .45rem; }
+  .aviso-pais__boton { justify-content: center; }
+}
