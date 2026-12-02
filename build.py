@@ -748,6 +748,27 @@ def bandera(pais):
             f'preserveAspectRatio="none">{figura}</svg></span>')
 
 
+def aviso_chile(sitio, sigla, idioma="es"):
+    """Franja para estudiantes de Chile (universidades listadas en universidades_chile)."""
+    if not sigla or sigla not in (sitio.get("universidades_chile") or []):
+        return ""
+    if idioma == "en":
+        titulo = "Studying in Chile? We help students from every Chilean university and institute"
+        texto = ("IACC, UNAB, UDLA, UCSC and more. We have a <strong>Chilean bank account</strong>: "
+                 "pay by local transfer in Chilean pesos (CLP), quick and hassle-free.")
+        boton = "Message us on WhatsApp"
+        msg = "Hi Lindey, I'm a student in Chile and I'd like my solution."
+    else:
+        titulo = "¿Estudias en Chile? Ayudamos a estudiantes de todas las universidades e institutos de Chile"
+        texto = ("IACC, UNAB, UDLA, UCSC y más. Contamos con <strong>cuenta bancaria chilena</strong>: "
+                 "paga por transferencia local en pesos chilenos (CLP), rápido y sin complicaciones.")
+        boton = "Escríbenos por WhatsApp"
+        msg = "Hola Lindey, soy estudiante de Chile y quiero pedir mi solucionario."
+    return (f'<aside class="aviso-pais" aria-label="Chile">{bandera("Chile")}'
+            f'<div class="aviso-pais__texto"><p class="aviso-pais__titulo">{titulo}</p><p>{texto}</p></div>'
+            f'<a class="boton aviso-pais__boton" href="{esc(enlace_whatsapp(sitio, msg))}" rel="noopener">{boton}</a></aside>')
+
+
 def franja_paises(sitio):
     """Banderitas que desfilan en la portada; cada una abre WhatsApp con el país en el mensaje."""
     paises = sitio.get("paises") or []
@@ -1146,6 +1167,7 @@ def pagina_ejercicio(sitio, ej, relacionados):
     contenido = f"""<div class="envoltura">
 {migas(raiz, [(ej['curso'], f"{raiz}{ej['curso_slug']}/"), (ej['tema'], None)])}
 <article class="ejercicio">
+  {aviso_chile(sitio, ej['universidad'])}
   <header class="ejercicio__cabecera">
     <p class="antetitulo">{esc(meta_ejercicio(ej))}</p>
     <h1>{esc(ej['tema'])}</h1>
@@ -1245,6 +1267,7 @@ def pagina_ejercicio_en(sitio, ej, relacionados):
     contenido = f"""<div class="envoltura">
 {migas(raiz, [(ej['curso_en'], curso_url), (ej['tema_en'], None)], "en")}
 <article class="ejercicio">
+  {aviso_chile(sitio, ej['universidad'], 'en')}
   <header class="ejercicio__cabecera">
     <p class="antetitulo">{esc(meta_ejercicio(ej, True, 'en'))}</p>
     <h1>{esc(ej['tema_en'])}</h1>
@@ -1500,6 +1523,7 @@ def pagina_documento(sitio, d, cursos_con_pagina=()):
     contenido = f"""<div class="envoltura">
 {migas(raiz, [("PDFs", f"{raiz}pdfs/"), (d['titulo'], None)])}
 <article class="documento">
+  {aviso_chile(sitio, d['universidad'])}
   <header class="ejercicio__cabecera">
     <p class="antetitulo">{esc(d['tipo'])} · {esc(d['curso'])}</p>
     <h1>{esc(d['titulo'])}</h1>
@@ -1550,6 +1574,7 @@ def pagina_documento_en(sitio, d):
     contenido = f"""<div class="envoltura">
 {migas(raiz, [("PDFs", f"{raiz}pdfs/"), (d['titulo_en'], None)], "en")}
 <article class="documento">
+  {aviso_chile(sitio, d['universidad'], 'en')}
   <header class="ejercicio__cabecera">
     <p class="antetitulo">{esc(d['tipo_en'])} · {esc(d['curso_en'])}</p>
     <h1>{esc(d['titulo_en'])}</h1>

@@ -64,7 +64,8 @@
     "Análisis Estructural I": "Structural Analysis I",
     "Física": "Physics",
     "Puentes": "Bridge Engineering",
-    "Estadística": "Statistics"
+    "Estadística": "Statistics",
+    "Operaciones Unitarias y Servicios Mina": "Unit Operations and Mine Services"
   },
   "orden_cursos": [
     "Estática",
@@ -102,7 +103,8 @@
     "Análisis Estructural I",
     "Física",
     "Puentes",
-    "Estadística"
+    "Estadística",
+    "Operaciones Unitarias y Servicios Mina"
   ],
   "marca_agua": {
     "texto": "LINDEY",
@@ -132,5 +134,11 @@
     "Nicaragua",
     "República Dominicana",
     "Cuba"
+  ],
+  "universidades_chile": [
+    "IACC",
+    "UNAB",
+    "UCSC",
+    "UDLA"
   ]
 }

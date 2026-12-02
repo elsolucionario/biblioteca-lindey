@@ -63,3 +63,6 @@ lista FRASES con segundo de inicio/fin por escena) + `VOZ_<TEMA>.bat`. Ella hace
 Cada PDF nuevo lleva también su versión en inglés (página /en/pdfs/...): en el .md poner `titulo_en`, `slug_en`
 (corto, en inglés), `descripcion_en`, `palabras_en` y, debajo de la transcripción en español, una línea `[en]`
 seguida de la traducción (## Problem 1, ...). El PDF descargable sigue siendo el original.
+
+## Franja Chile
+Las páginas (ejercicios y PDFs, es/en) cuya universidad está en `universidades_chile` de sitio.json muestran arriba una franja "¿Estudias en Chile?…" con cuenta bancaria chilena y botón de WhatsApp (función `aviso_chile` en build.py). Para una nueva universidad chilena, agrega su sigla a esa lista.
