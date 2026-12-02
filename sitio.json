@@ -23,7 +23,8 @@
     "UCV": "Universidad César Vallejo",
     "UDLA": "Universidad de Las Américas",
     "UP": "Universidad de Panamá",
-    "FIDELITAS": "Universidad Fidélitas"
+    "FIDELITAS": "Universidad Fidélitas",
+    "UAI": "Universidad Autónoma de Ica"
   },
   "nombre_en": "Lindey Library",
   "descripcion_en": "Free library of university engineering exercises with full problem statement and figure: Statics, Dynamics, Strength of Materials, Mechanics of Materials and more.",
@@ -62,7 +63,8 @@
     "Análisis Estructural II": "Structural Analysis II",
     "Análisis Estructural I": "Structural Analysis I",
     "Física": "Physics",
-    "Puentes": "Bridge Engineering"
+    "Puentes": "Bridge Engineering",
+    "Estadística": "Statistics"
   },
   "orden_cursos": [
     "Estática",
@@ -99,7 +101,8 @@
     "Análisis Estructural II",
     "Análisis Estructural I",
     "Física",
-    "Puentes"
+    "Puentes",
+    "Estadística"
   ],
   "marca_agua": {
     "texto": "LINDEY",
