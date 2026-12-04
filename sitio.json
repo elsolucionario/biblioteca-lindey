@@ -67,7 +67,8 @@
     "Puentes": "Bridge Engineering",
     "Estadística": "Statistics",
     "Operaciones Unitarias y Servicios Mina": "Unit Operations and Mine Services",
-    "Análisis de Datos Dinámicos": "Dynamic Data Analysis"
+    "Análisis de Datos Dinámicos": "Dynamic Data Analysis",
+    "Metrología": "Metrology"
   },
   "orden_cursos": [
     "Estática",
@@ -107,7 +108,8 @@
     "Puentes",
     "Estadística",
     "Operaciones Unitarias y Servicios Mina",
-    "Análisis de Datos Dinámicos"
+    "Análisis de Datos Dinámicos",
+    "Metrología"
   ],
   "marca_agua": {
     "texto": "LINDEY",
