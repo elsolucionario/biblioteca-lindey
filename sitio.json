@@ -24,7 +24,8 @@
     "UDLA": "Universidad de Las Américas",
     "UP": "Universidad de Panamá",
     "FIDELITAS": "Universidad Fidélitas",
-    "UAI": "Universidad Autónoma de Ica"
+    "UAI": "Universidad Autónoma de Ica",
+    "CIBERTEC": "Instituto de Educación Superior Cibertec"
   },
   "nombre_en": "Lindey Library",
   "descripcion_en": "Free library of university engineering exercises with full problem statement and figure: Statics, Dynamics, Strength of Materials, Mechanics of Materials and more.",
@@ -65,7 +66,8 @@
     "Física": "Physics",
     "Puentes": "Bridge Engineering",
     "Estadística": "Statistics",
-    "Operaciones Unitarias y Servicios Mina": "Unit Operations and Mine Services"
+    "Operaciones Unitarias y Servicios Mina": "Unit Operations and Mine Services",
+    "Análisis de Datos Dinámicos": "Dynamic Data Analysis"
   },
   "orden_cursos": [
     "Estática",
@@ -104,7 +106,8 @@
     "Física",
     "Puentes",
     "Estadística",
-    "Operaciones Unitarias y Servicios Mina"
+    "Operaciones Unitarias y Servicios Mina",
+    "Análisis de Datos Dinámicos"
   ],
   "marca_agua": {
     "texto": "LINDEY",
