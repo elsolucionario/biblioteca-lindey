@@ -591,3 +591,53 @@ a.chip--curso:hover { color: #fff; }
   .aviso-pais__lista { flex-direction: column; gap: .45rem; }
   .aviso-pais__boton { justify-content: center; }
 }
+
+/* ---------- Modo de temporada (temporadas.js + sitio.json) ---------- */
+.temporada__franja { position: relative; color: #fff; overflow: hidden; }
+.temporada__in { display: flex; align-items: center; gap: .9rem; min-height: 52px; padding-top: .55rem; padding-bottom: .55rem; }
+.temporada__adorno { flex: none; font-size: 1.5rem; line-height: 1; }
+.temporada__texto { flex: 1; margin: 0; font-size: .93rem; line-height: 1.4; }
+.temporada__texto strong { font-weight: 800; }
+.temporada__boton { flex: none; padding: .5rem 1rem; border-radius: 999px; font-weight: 800; font-size: .85rem;
+  text-decoration: none; white-space: nowrap; transition: transform .15s ease; }
+.temporada__boton:hover { transform: translateY(-1px); }
+.temporada__cerrar { flex: none; background: none; border: 0; color: inherit; opacity: .7; font-size: 1.4rem; line-height: 1; cursor: pointer; padding: .2rem .4rem; }
+.temporada__cerrar:hover { opacity: 1; }
+@media (max-width: 720px) {
+  .temporada__in { flex-wrap: wrap; gap: .5rem .7rem; }
+  .temporada__texto { flex-basis: calc(100% - 5rem); font-size: .86rem; }
+  .temporada__boton { margin-left: 2.3rem; }
+}
+
+/* Navidad */
+.temporada-navidad .temporada__franja { background: linear-gradient(100deg, #7a0f1d 0%, #b3172b 45%, #0f5a33 100%); }
+.temporada-navidad .temporada__franja::before { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .18;
+  background-image: radial-gradient(circle at 10% 30%, #fff 1.5px, transparent 2px), radial-gradient(circle at 60% 70%, #fff 1.5px, transparent 2px);
+  background-size: 46px 46px, 64px 64px; }
+.temporada-navidad .temporada__adorno::before { content: "🎄"; }
+.temporada-navidad .temporada__texto strong { color: #ffe08a; }
+.temporada-navidad .temporada__boton { background: #ffe08a; color: #5a0b16; box-shadow: 0 6px 16px -8px rgba(0,0,0,.6); }
+.temporada-navidad .cabecera { position: relative; }
+.temporada-navidad .cabecera::after { content: ""; position: absolute; left: 0; right: 0; bottom: -7px; height: 10px; z-index: 2; pointer-events: none;
+  background:
+    radial-gradient(circle, #ff4d4d 3px, transparent 3.5px) 0 2px / 56px 10px repeat-x,
+    radial-gradient(circle, #ffd84d 3px, transparent 3.5px) 14px 2px / 56px 10px repeat-x,
+    radial-gradient(circle, #4dff88 3px, transparent 3.5px) 28px 2px / 56px 10px repeat-x,
+    radial-gradient(circle, #4dc3ff 3px, transparent 3.5px) 42px 2px / 56px 10px repeat-x;
+  animation: luces-navidad 1.6s steps(2) infinite; }
+@keyframes luces-navidad { 50% { filter: brightness(.55); } }
+.temporada__nieve { position: fixed; inset: 0; pointer-events: none; z-index: 40; overflow: hidden; }
+.temporada__nieve .copo { position: absolute; top: -24px; color: #fff; text-shadow: 0 0 4px rgba(120,160,220,.7);
+  animation: caer-copo linear infinite; }
+@keyframes caer-copo { to { transform: translate3d(40px, 110vh, 0) rotate(240deg); } }
+@media (prefers-reduced-motion: reduce) { .temporada-navidad .cabecera::after { animation: none; } }
+
+/* Fiestas Patrias Perú */
+.temporada-fiestas-patrias-peru .temporada__franja { background: linear-gradient(90deg, #d91023 0 33%, #b80d1d 33% 67%, #d91023 67%); }
+.temporada-fiestas-patrias-peru .temporada__adorno::before { content: "🇵🇪"; }
+.temporada-fiestas-patrias-peru .temporada__boton { background: #fff; color: #b80d1d; }
+
+/* Fiestas Patrias Chile */
+.temporada-fiestas-patrias-chile .temporada__franja { background: linear-gradient(100deg, #0039a6 0%, #0b2f7a 55%, #d52b1e 100%); }
+.temporada-fiestas-patrias-chile .temporada__adorno::before { content: "🇨🇱"; }
+.temporada-fiestas-patrias-chile .temporada__boton { background: #fff; color: #0039a6; }

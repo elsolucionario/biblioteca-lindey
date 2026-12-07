@@ -66,3 +66,6 @@ seguida de la traducción (## Problem 1, ...). El PDF descargable sigue siendo e
 
 ## Franja Chile
 Las páginas (ejercicios y PDFs, es/en) cuya universidad está en `universidades_chile` de sitio.json muestran arriba una franja "¿Estudias en Chile?…" con cuenta bancaria chilena y botón de WhatsApp (función `aviso_chile` en build.py). Para una nueva universidad chilena, agrega su sigla a esa lista.
+
+## Modo de temporada (Navidad, Fiestas Patrias…)
+`sitio.json` → `temporadas`: lista con `id`, `desde` y `hasta` (MM-DD, se repite cada año; puede cruzar el año, ej. 12-01 → 01-01), `nieve` y textos `es`/`en` (titulo, texto, boton). `estaticos/temporadas.js` lee `temporadas.json` y decide con la fecha de Lima: se enciende y se apaga solo, sin republicar. Estilos en `estilos.css` (`.temporada-<id>`). Para previsualizar fuera de fecha: `?temporada=<id>` en la URL. Para un evento nuevo: agregar la entrada en sitio.json y sus colores en estilos.css.

@@ -921,6 +921,7 @@ def pagina(sitio, *, raiz, ruta, titulo, descripcion, contenido, imagen_social=N
 {pie_de_pagina(sitio, t, raiz, en, wa, enlaces_pie)}
 <a class="flotante" href="{wa}" rel="noopener" aria-label="{t['aria_asesoria']} {esc(sitio['whatsapp_visible'])}">{ICONO_CHAT}<span>{t['asesoria']}</span></a>
 <script src="{raiz}buscador.js" defer></script>
+<script src="{raiz}temporadas.js?v={VERSION_CSS}" defer></script>
 </body>
 </html>
 """
@@ -1825,6 +1826,7 @@ def main():
             escribir(f"en/{slugify(sitio['cursos_en'].get(curso, curso))}/index.html", pagina_curso_en(sitio, curso, del_curso))
     escribir("en/index.html", pagina_portada_en(sitio, con_en, cursos))
     escribir("buscar-en.json", indice_busqueda_en(ejercicios))
+    escribir("temporadas.json", json.dumps({"whatsapp": enlace_whatsapp(sitio, ""), "temporadas": sitio.get("temporadas", [])}, ensure_ascii=False))
     escribir("pdfs/index.html", pagina_repositorio(sitio, ejercicios, documentos, cursos))
     escribir("ejercicios/index.html", pagina_indice(sitio, ejercicios, cursos))
     escribir("index.html", pagina_portada(sitio, ejercicios, documentos, cursos, universidades))

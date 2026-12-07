@@ -146,5 +146,55 @@
     "UNAB",
     "UCSC",
     "UDLA"
+  ],
+  "temporadas": [
+    {
+      "id": "navidad",
+      "desde": "12-01",
+      "hasta": "01-01",
+      "nieve": true,
+      "es": {
+        "titulo": "¡Felices fiestas!",
+        "texto": "Cierra tu ciclo con éxito: te ayudamos con tus exámenes finales y trabajos de fin de año.",
+        "boton": "Pide tu solucionario"
+      },
+      "en": {
+        "titulo": "Happy holidays!",
+        "texto": "Finish your term strong: we help with your final exams and end-of-year assignments.",
+        "boton": "Get your solution"
+      }
+    },
+    {
+      "id": "fiestas-patrias-peru",
+      "desde": "07-20",
+      "hasta": "07-31",
+      "nieve": false,
+      "es": {
+        "titulo": "¡Felices Fiestas Patrias, Perú!",
+        "texto": "Aprovecha el feriado para ponerte al día: te ayudamos con tus prácticas y parciales.",
+        "boton": "Pide tu solucionario"
+      },
+      "en": {
+        "titulo": "Happy Peruvian Independence Day!",
+        "texto": "Use the holiday to catch up: we help with your quizzes and midterms.",
+        "boton": "Get your solution"
+      }
+    },
+    {
+      "id": "fiestas-patrias-chile",
+      "desde": "09-15",
+      "hasta": "09-20",
+      "nieve": false,
+      "es": {
+        "titulo": "¡Felices Fiestas Patrias, Chile!",
+        "texto": "Ayudamos a estudiantes de todas las universidades e institutos de Chile, con cuenta bancaria chilena.",
+        "boton": "Pide tu solucionario"
+      },
+      "en": {
+        "titulo": "Happy Fiestas Patrias, Chile!",
+        "texto": "We help students from every Chilean university and institute, with a Chilean bank account.",
+        "boton": "Get your solution"
+      }
+    }
   ]
 }
