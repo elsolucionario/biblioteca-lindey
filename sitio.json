@@ -69,7 +69,8 @@
     "Estadística": "Statistics",
     "Operaciones Unitarias y Servicios Mina": "Unit Operations and Mine Services",
     "Análisis de Datos Dinámicos": "Dynamic Data Analysis",
-    "Metrología": "Metrology"
+    "Metrología": "Metrology",
+    "Resistencia de Materiales II": "Strength of Materials II"
   },
   "orden_cursos": [
     "Estática",
@@ -110,7 +111,8 @@
     "Estadística",
     "Operaciones Unitarias y Servicios Mina",
     "Análisis de Datos Dinámicos",
-    "Metrología"
+    "Metrología",
+    "Resistencia de Materiales II"
   ],
   "marca_agua": {
     "texto": "LINDEY",
