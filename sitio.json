@@ -27,7 +27,8 @@
     "UAI": "Universidad Autónoma de Ica",
     "CIBERTEC": "Instituto de Educación Superior Cibertec",
     "UANDINA": "Universidad Andina del Cusco",
-    "UNASAM": "Universidad Nacional Santiago Antúnez de Mayolo"
+    "UNASAM": "Universidad Nacional Santiago Antúnez de Mayolo",
+    "DUOC": "Duoc UC"
   },
   "nombre_en": "Lindey Library",
   "descripcion_en": "Free library of university engineering exercises with full problem statement and figure: Statics, Dynamics, Strength of Materials, Mechanics of Materials and more.",
@@ -75,7 +76,8 @@
     "Mecánica de Materiales": "Mechanics of Materials",
     "Carguío y Transporte": "Loading and Haulage",
     "Comportamiento Organizacional y Liderazgo": "Organizational Behavior and Leadership",
-    "Seminario de Título": "Degree Seminar"
+    "Seminario de Título": "Degree Seminar",
+    "Herramientas de Álgebra y Cálculo": "Algebra and Calculus Tools"
   },
   "orden_cursos": [
     "Estática",
@@ -121,7 +123,8 @@
     "Mecánica de Materiales",
     "Carguío y Transporte",
     "Comportamiento Organizacional y Liderazgo",
-    "Seminario de Título"
+    "Seminario de Título",
+    "Herramientas de Álgebra y Cálculo"
   ],
   "marca_agua": {
     "texto": "LINDEY",
@@ -156,7 +159,8 @@
     "IACC",
     "UNAB",
     "UCSC",
-    "UDLA"
+    "UDLA",
+    "DUOC"
   ],
   "temporadas": [
     {
