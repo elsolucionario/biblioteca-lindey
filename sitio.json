@@ -26,7 +26,8 @@
     "FIDELITAS": "Universidad Fidélitas",
     "UAI": "Universidad Autónoma de Ica",
     "CIBERTEC": "Instituto de Educación Superior Cibertec",
-    "UANDINA": "Universidad Andina del Cusco"
+    "UANDINA": "Universidad Andina del Cusco",
+    "UNASAM": "Universidad Nacional Santiago Antúnez de Mayolo"
   },
   "nombre_en": "Lindey Library",
   "descripcion_en": "Free library of university engineering exercises with full problem statement and figure: Statics, Dynamics, Strength of Materials, Mechanics of Materials and more.",
@@ -70,7 +71,11 @@
     "Operaciones Unitarias y Servicios Mina": "Unit Operations and Mine Services",
     "Análisis de Datos Dinámicos": "Dynamic Data Analysis",
     "Metrología": "Metrology",
-    "Resistencia de Materiales II": "Strength of Materials II"
+    "Resistencia de Materiales II": "Strength of Materials II",
+    "Mecánica de Materiales": "Mechanics of Materials",
+    "Carguío y Transporte": "Loading and Haulage",
+    "Comportamiento Organizacional y Liderazgo": "Organizational Behavior and Leadership",
+    "Seminario de Título": "Degree Seminar"
   },
   "orden_cursos": [
     "Estática",
@@ -112,7 +117,11 @@
     "Operaciones Unitarias y Servicios Mina",
     "Análisis de Datos Dinámicos",
     "Metrología",
-    "Resistencia de Materiales II"
+    "Resistencia de Materiales II",
+    "Mecánica de Materiales",
+    "Carguío y Transporte",
+    "Comportamiento Organizacional y Liderazgo",
+    "Seminario de Título"
   ],
   "marca_agua": {
     "texto": "LINDEY",
