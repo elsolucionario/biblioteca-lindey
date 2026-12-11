@@ -28,7 +28,8 @@
     "CIBERTEC": "Instituto de Educación Superior Cibertec",
     "UANDINA": "Universidad Andina del Cusco",
     "UNASAM": "Universidad Nacional Santiago Antúnez de Mayolo",
-    "DUOC": "Duoc UC"
+    "DUOC": "Duoc UC",
+    "UNMSM": "Universidad Nacional Mayor de San Marcos"
   },
   "nombre_en": "Lindey Library",
   "descripcion_en": "Free library of university engineering exercises with full problem statement and figure: Statics, Dynamics, Strength of Materials, Mechanics of Materials and more.",
