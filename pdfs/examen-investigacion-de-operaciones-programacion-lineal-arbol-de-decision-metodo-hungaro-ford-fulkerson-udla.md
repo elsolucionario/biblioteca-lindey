@@ -5,7 +5,7 @@ slug_en: operations-research-exam-ein7937-linear-programming-decision-tree-hunga
 curso: Investigación de Operaciones
 universidad: UDLA
 tipo: Examen
-archivo: examen-investigacion-de-operaciones-ein7937-udla.docx
+archivo: examen-investigacion-de-operaciones-ein7937-udla.pdf
 fecha: 2026-12-13
 palabras: investigación de operaciones, EIN7937, UDLA, Universidad de Las Américas, examen, programación lineal, consultores senior y analistas junior, NexaTech, método simplex, última tabla simplex, precio sombra, análisis de decisiones, árbol de decisión, valor monetario esperado, VME, valor de la información, plan de mantenimiento de flota, problema de asignación, método húngaro, flujo máximo, algoritmo de Ford-Fulkerson, red eléctrica
 palabras_en: operations research, EIN7937, UDLA, Universidad de Las Américas, exam, linear programming, senior consultants and junior analysts, simplex method, final simplex tableau, shadow price, decision analysis, decision tree, expected monetary value, EMV, value of information, fleet maintenance plan, assignment problem, Hungarian method, maximum flow, Ford-Fulkerson algorithm, power network
