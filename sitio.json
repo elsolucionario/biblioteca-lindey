@@ -90,7 +90,8 @@
     "Administración de Procesos y Contratos": "Process and Contract Management",
     "Economía Circular": "Circular Economy",
     "Formulación de Proyectos": "Project Formulation",
-    "Emprendimiento e Intraemprendimiento": "Entrepreneurship and Intrapreneurship"
+    "Emprendimiento e Intraemprendimiento": "Entrepreneurship and Intrapreneurship",
+    "Termodinámica": "Thermodynamics"
   },
   "orden_cursos": [
     "Estática",
@@ -145,7 +146,8 @@
     "Administración de Procesos y Contratos",
     "Economía Circular",
     "Formulación de Proyectos",
-    "Emprendimiento e Intraemprendimiento"
+    "Emprendimiento e Intraemprendimiento",
+    "Termodinámica"
   ],
   "marca_agua": {
     "texto": "LINDEY",
