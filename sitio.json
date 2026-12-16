@@ -31,7 +31,8 @@
     "UNASAM": "Universidad Nacional Santiago Antúnez de Mayolo",
     "DUOC": "Duoc UC",
     "UNMSM": "Universidad Nacional Mayor de San Marcos",
-    "UTEA": "Universidad Tecnológica de los Andes"
+    "UTEA": "Universidad Tecnológica de los Andes",
+    "UNAC": "Universidad Nacional del Callao"
   },
   "nombre_en": "Lindey Library",
   "descripcion_en": "Free library of university engineering exercises with full problem statement and figure: Statics, Dynamics, Strength of Materials, Mechanics of Materials and more.",
