@@ -33,6 +33,9 @@ E-ReCyclos SpA recolecta teléfonos, computadores y tablets en escuelas y superm
 ## Pregunta 6
 ¿Cómo una estrategia de valor compartido puede darle ventaja competitiva?
 
+## Pregunta 7
+¿Existen oportunidades de cooperación con otros actores de la sociedad que fortalezcan la estrategia de valor compartido? Fundamente y dé 2 ejemplos.
+
 [en]
 ## Case
 E-ReCyclos SpA collects phones, computers and tablets from schools and supermarkets in southern Chile; it recovers materials as inputs and refurbishes devices for rural schools.
@@ -54,3 +57,6 @@ How could it apply corporate social responsibility principles?
 
 ## Question 6
 How can a shared value strategy give it a competitive advantage?
+
+## Question 7
+Are there opportunities to cooperate with other actors in society to strengthen the shared value strategy? Justify and give 2 examples.
