@@ -32,7 +32,8 @@
     "DUOC": "Duoc UC",
     "UNMSM": "Universidad Nacional Mayor de San Marcos",
     "UTEA": "Universidad Tecnológica de los Andes",
-    "UNAC": "Universidad Nacional del Callao"
+    "UNAC": "Universidad Nacional del Callao",
+    "IPLACEX": "Instituto Profesional IPLACEX"
   },
   "nombre_en": "Lindey Library",
   "descripcion_en": "Free library of university engineering exercises with full problem statement and figure: Statics, Dynamics, Strength of Materials, Mechanics of Materials and more.",
@@ -83,7 +84,13 @@
     "Seminario de Título": "Degree Seminar",
     "Herramientas de Álgebra y Cálculo": "Algebra and Calculus Tools",
     "Concreto Armado I": "Reinforced Concrete I",
-    "Ecuaciones Diferenciales": "Differential Equations"
+    "Ecuaciones Diferenciales": "Differential Equations",
+    "Software de Administración ERP": "ERP Management Software",
+    "Ciberseguridad": "Cybersecurity",
+    "Administración de Procesos y Contratos": "Process and Contract Management",
+    "Economía Circular": "Circular Economy",
+    "Formulación de Proyectos": "Project Formulation",
+    "Emprendimiento e Intraemprendimiento": "Entrepreneurship and Intrapreneurship"
   },
   "orden_cursos": [
     "Estática",
@@ -132,7 +139,13 @@
     "Seminario de Título",
     "Herramientas de Álgebra y Cálculo",
     "Concreto Armado I",
-    "Ecuaciones Diferenciales"
+    "Ecuaciones Diferenciales",
+    "Software de Administración ERP",
+    "Ciberseguridad",
+    "Administración de Procesos y Contratos",
+    "Economía Circular",
+    "Formulación de Proyectos",
+    "Emprendimiento e Intraemprendimiento"
   ],
   "marca_agua": {
     "texto": "LINDEY",
@@ -168,7 +181,8 @@
     "UNAB",
     "UCSC",
     "UDLA",
-    "DUOC"
+    "DUOC",
+    "IPLACEX"
   ],
   "temporadas": [
     {
