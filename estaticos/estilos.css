@@ -184,6 +184,21 @@ a.chip:hover { border-color: var(--celeste-medio); }
 .chip--curso { background: var(--marino); color: var(--lima); border-color: var(--marino); }
 a.chip--curso:hover { color: #fff; }
 .chip--suave { background: transparent; color: var(--texto-suave); border-color: var(--borde); font-weight: 600; }
+/* Botón palpitante "Solucionario" junto a las etiquetas de los PDFs */
+.chip--solucionario {
+  position: relative; display: inline-flex; align-items: center; gap: .4rem;
+  background: #25d366; color: #fff; border-color: #1fb457; font-weight: 800; letter-spacing: .01em;
+  animation: latido-sol 1.4s ease-in-out infinite;
+}
+.chip--solucionario svg { width: 16px; height: 16px; flex: none; }
+.chip--solucionario::after {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+  animation: onda-sol 1.4s ease-out infinite;
+}
+a.chip--solucionario:hover, a.chip--solucionario:focus-visible { color: #fff; background: #1ebe5b; border-color: #179c4b; animation-play-state: paused; }
+@keyframes latido-sol { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.08); } }
+@keyframes onda-sol { 0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, .7); } 100% { box-shadow: 0 0 0 12px rgba(37, 211, 102, 0); } }
+@media (prefers-reduced-motion: reduce) { .chip--solucionario, .chip--solucionario::after { animation: none; } }
 
 .ejercicio__cuerpo { display: grid; gap: 1.75rem; }
 @media (min-width: 900px) {

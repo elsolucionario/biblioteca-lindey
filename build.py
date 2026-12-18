@@ -819,6 +819,14 @@ ICONO_ENLACE = icono("M10.6 13.4a1 1 0 0 1 0-1.4l3.4-3.4a1 1 0 1 1 1.4 1.4L12 13
 ICONO_COMPARTIR = icono("M18 16a3 3 0 0 0-2.4 1.2l-6.7-3.4a3 3 0 0 0 0-1.6l6.7-3.4A3 3 0 1 0 15 7l-6.7 3.4a3 3 0 1 0 0 3.2L15 17a3 3 0 1 0 3-1z")
 
 
+def boton_solucionario(sitio, mensaje, idioma="es"):
+    """Botón palpitante junto a las etiquetas de un PDF: lleva al WhatsApp de Lindey con el PDF ya nombrado."""
+    texto = "Solution" if idioma == "en" else "Solucionario"
+    aria = ("Get your solution on WhatsApp " if idioma == "en" else "Pide tu solucionario por WhatsApp ") + sitio["whatsapp_visible"]
+    return (f'<a class="chip chip--solucionario" href="{esc(enlace_whatsapp(sitio, mensaje))}" target="_blank" rel="noopener" '
+            f'aria-label="{esc(aria)}">{ICONO_CHAT}<span>{texto}</span></a>')
+
+
 def enlace_whatsapp(sitio, mensaje):
     return f"https://wa.me/{sitio['whatsapp']}?text={quote(mensaje)}"
 
@@ -1526,6 +1534,7 @@ def pagina_documento(sitio, d, cursos_con_pagina=()):
         if extra:
             chips.append(f'<span class="chip chip--suave">{esc(extra)}</span>')
     chips.append(etiqueta_vistas(d, "chip chip--vistas", contar=True))
+    chips.append(boton_solucionario(sitio, mensaje))
     transcripcion = (d["contenido_html"] or
                      "<p>La transcripción de este documento estará disponible pronto.</p>")
     contenido = f"""<div class="envoltura">
@@ -1576,6 +1585,7 @@ def pagina_documento_en(sitio, d):
     for extra in (d["tipo_en"], f"{d['n_paginas']} pages" if d.get("n_paginas") else ""):
         if extra:
             chips.append(f'<span class="chip chip--suave">{esc(extra)}</span>')
+    chips.append(boton_solucionario(sitio, mensaje, "en"))
     palabras = ""
     if d["palabras_en"]:
         palabras = '<p class="palabras"><span>Concepts:</span> ' + ", ".join(esc(p) for p in d["palabras_en"]) + "</p>"
