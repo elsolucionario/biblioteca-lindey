@@ -1157,6 +1157,7 @@ def pagina_ejercicio(sitio, ej, relacionados):
     for extra in (ej["evaluacion"], ej["etiqueta"]):
         if extra:
             chips.append(f'<span class="chip chip--suave">{esc(extra)}</span>')
+    chips.append(boton_solucionario(sitio, mensaje))
 
     palabras = ""
     if ej["palabras"]:
@@ -1262,6 +1263,7 @@ def pagina_ejercicio_en(sitio, ej, relacionados):
     for extra in (ej["evaluacion_en"], ej["etiqueta_en"]):
         if extra:
             chips.append(f'<span class="chip chip--suave">{esc(extra)}</span>')
+    chips.append(boton_solucionario(sitio, mensaje, "en"))
     palabras = ""
     if ej["palabras_en"]:
         palabras = '<p class="palabras"><span>Concepts:</span> ' + ", ".join(esc(p) for p in ej["palabras_en"]) + "</p>"
