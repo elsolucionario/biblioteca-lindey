@@ -91,7 +91,8 @@
     "Economía Circular": "Circular Economy",
     "Formulación de Proyectos": "Project Formulation",
     "Emprendimiento e Intraemprendimiento": "Entrepreneurship and Intrapreneurship",
-    "Termodinámica": "Thermodynamics"
+    "Termodinámica": "Thermodynamics",
+    "Proyecto de Título para Ingeniería Industrial": "Capstone Project for Industrial Engineering"
   },
   "orden_cursos": [
     "Estática",
@@ -147,7 +148,8 @@
     "Economía Circular",
     "Formulación de Proyectos",
     "Emprendimiento e Intraemprendimiento",
-    "Termodinámica"
+    "Termodinámica",
+    "Proyecto de Título para Ingeniería Industrial"
   ],
   "marca_agua": {
     "texto": "LINDEY",
