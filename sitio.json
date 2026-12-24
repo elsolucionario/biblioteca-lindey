@@ -33,7 +33,8 @@
     "UNMSM": "Universidad Nacional Mayor de San Marcos",
     "UTEA": "Universidad Tecnológica de los Andes",
     "UNAC": "Universidad Nacional del Callao",
-    "IPLACEX": "Instituto Profesional IPLACEX"
+    "IPLACEX": "Instituto Profesional IPLACEX",
+    "UNAMBA": "Universidad Nacional Micaela Bastidas de Apurímac"
   },
   "nombre_en": "Lindey Library",
   "descripcion_en": "Free library of university engineering exercises with full problem statement and figure: Statics, Dynamics, Strength of Materials, Mechanics of Materials and more.",
@@ -92,7 +93,8 @@
     "Formulación de Proyectos": "Project Formulation",
     "Emprendimiento e Intraemprendimiento": "Entrepreneurship and Intrapreneurship",
     "Termodinámica": "Thermodynamics",
-    "Proyecto de Título para Ingeniería Industrial": "Capstone Project for Industrial Engineering"
+    "Proyecto de Título para Ingeniería Industrial": "Capstone Project for Industrial Engineering",
+    "Física II": "Physics II"
   },
   "orden_cursos": [
     "Estática",
@@ -129,6 +131,7 @@
     "Análisis Estructural II",
     "Análisis Estructural I",
     "Física",
+    "Física II",
     "Puentes",
     "Estadística",
     "Operaciones Unitarias y Servicios Mina",
