@@ -94,7 +94,9 @@
     "Emprendimiento e Intraemprendimiento": "Entrepreneurship and Intrapreneurship",
     "Termodinámica": "Thermodynamics",
     "Proyecto de Título para Ingeniería Industrial": "Capstone Project for Industrial Engineering",
-    "Física II": "Physics II"
+    "Física II": "Physics II",
+    "Psicoprevención y Psicología de la Emergencia": "Psychological Prevention and Emergency Psychology",
+    "Salud Ocupacional y Epidemiología": "Occupational Health and Epidemiology"
   },
   "orden_cursos": [
     "Estática",
@@ -152,7 +154,9 @@
     "Formulación de Proyectos",
     "Emprendimiento e Intraemprendimiento",
     "Termodinámica",
-    "Proyecto de Título para Ingeniería Industrial"
+    "Proyecto de Título para Ingeniería Industrial",
+    "Psicoprevención y Psicología de la Emergencia",
+    "Salud Ocupacional y Epidemiología"
   ],
   "marca_agua": {
     "texto": "LINDEY",
