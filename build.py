@@ -68,6 +68,7 @@ TIPOS_EN = [("Práctica calificada", "Graded practice"), ("Lista de ejercicios",
 ETIQUETAS_EN = [("Pregunta", "Question"), ("Problema", "Problem"), ("Ejercicio", "Exercise")]
 EVALUACIONES_EN = [("Práctica calificada", "Graded practice"), ("Trabajo grupal", "Group assignment"),
                    ("Examen práctico", "Practical exam"), ("Examen parcial", "Midterm exam"),
+                   ("Examen de aplazados", "Make-up exam"),
                    ("Examen final", "Final exam"), ("Práctica", "Practice"), ("Tarea", "Homework"),
                    ("Laboratorio", "Lab")]
 
